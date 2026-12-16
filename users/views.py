@@ -8,7 +8,7 @@ from django.utils import timezone
 def health_check(request):
     return JsonResponse({
         "success": True,
-        "message": "Django API is working",
+        "message": "Django API is working Now Update Code",
         "data": {
             "status": "healthy",
             "application": "deployment_check",
